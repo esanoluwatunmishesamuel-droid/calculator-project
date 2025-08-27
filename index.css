@@ -1,0 +1,51 @@
+body{
+    background-color: black;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 6vh;
+    font-weight: bolder;
+    font-family: 'Times New Roman', Times, serif;
+}
+main{
+max-width: 80%;
+background-color: rgba(128, 128, 128, 0.276);
+padding: 4vh;
+gap: 5px;
+}
+.buttondiv{
+    padding: 4vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 10px;
+
+
+    
+}
+.buttonstyle{
+    height: 70px;
+    width: 70px;
+    border-radius: 50px;
+    background-color: rgba(128, 128, 128, 0.568);
+    border: none;
+    color: white;
+    font-weight: bolder;
+    font-size: 4vh;
+}
+.output{
+    text-align: end;
+    padding: 0px 1vh;
+    font-size: clamp(3rem, 2vh, 4rem);
+    margin-left: 30px;
+}
+.greentext{
+    color: green;
+}
+.redtext{
+    color: red;
+}
+.backgreen{
+    background-color: green;
+}

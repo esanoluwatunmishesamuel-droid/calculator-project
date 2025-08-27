@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <link rel="stylesheet" href="index.css">
+    <title>Document</title>
+</head>
+<body>
+   <h1>calculator</h1>
+
+
+   <main>
+        <div class="output"> 0</div>
+    
+        <div class="buttondiv">
+            <button onclick="clearcal('c')" class="buttonstyle BUTTONJS redtext">C</button>
+            <button onclick="variables('()')" class="buttonstyle BUTTONJS greentext">()</button>
+            <button onclick="" class="buttonstyle BUTTONJS greentext">%</button>
+            <button onclick="variables('/')" class="buttonstyle BUTTONJS greentext">/</button>
+            <button onclick="variables('7')" class="buttonstyle BUTTONJS">7</button>
+            <button onclick="variables('8')" class="buttonstyle BUTTONJS">8</button>
+            <button onclick="variables('9')" class="buttonstyle BUTTONJS">9</button>
+            <button onclick="variables('*')" class="buttonstyle BUTTONJS greentext">*</button>
+            <button onclick="variables('4')" class="buttonstyle BUTTONJS">4</button>
+            <button onclick="variables('5')" class="buttonstyle BUTTONJS">5</button>
+            <button onclick="variables('6')" class="buttonstyle BUTTONJS">6</button>
+            <button onclick="variables('-')" class="buttonstyle BUTTONJS greentext">-</button>
+            <button onclick="variables('1')" class="buttonstyle BUTTONJS">1</button>
+            <button onclick="variables('2')" class="buttonstyle BUTTONJS">2</button>
+            <button onclick="variables('3')" class="buttonstyle BUTTONJS">3</button>
+            <button onclick="variables('+')" class="buttonstyle BUTTONJS greentext">+</button>
+            <button onclick="" class="buttonstyle BUTTONJS ">+/-</button>
+            <button onclick="variables('0')" class="buttonstyle BUTTONJS">0</button>
+            <button onclick="variables('.')" class="buttonstyle BUTTONJS">.</button>
+            <button onclick="evaluatecal('=')" class="buttonstyle BUTTONJS backgreen">=</button>    
+
+        </div>
+
+
+
+
+
+
+
+   </main>
+   <script>
+//  let obj = [{
+//     name: 'sam',
+//     age:'15',
+//     time:'10 am',
+//     bool:'true',
+//  },
+//  {
+//     name: 'ade',
+//     age:'28',
+//     time:'6 am',
+//     bool:'false',
+//  },
+//  {
+//     name: 'david',
+//     age:'59',
+//     time:'7 pm',
+//     bool:'maybe',
+//  }
+
+
+
+
+ 
+ 
+
+   
+    
+    
+        let calculations = '0'
+
+        let domdisplay = document.querySelector('.output')
+
+
+
+        function variables (x){
+            calculations += x
+            domdisplayfunc()
+            console.log(calculations)
+            
+        }
+        function evaluatecal(c){
+            // calculations = eval(calculations)
+            // console.log(calculations)
+           
+           
+            try{
+            calculations = eval(calculations)
+            domdisplayfunc()
+            console.log(calculations)
+            }catch(error){
+                domdisplayfunc()
+                console.log(error.name)
+                
+            }
+
+        }
+
+        function clearcal(){
+            calculations = ''
+           domdisplayfunc()
+            console.log(calculations)
+            
+        }
+
+        
+        
+        function domdisplayfunc(){
+            domdisplay.innerHTML = calculations
+        }
+
+
+
+
+
+
+
+
+   </script>
+</body>
+</html>
